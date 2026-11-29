@@ -55,5 +55,13 @@ class Program
         //3.The data is not protected because any code can modify the fields.
 
         #endregion
+
+        #region Question 2 (b)
+        // b. How can private fields and public properties improve this design?
+
+        // 1.Make fields private to protect the data
+        // 2.Using public properties to control access and add validation inside the property setters
+
+        #endregion
     }
 }
