@@ -9,6 +9,13 @@ public class Customer
     public string Name;
 }
 
+public struct Shipment
+{
+    public string Description;
+    public double Weight;
+    public decimal DeliveryFee;
+}
+
 class Program
 {
     static void Main()
@@ -36,7 +43,16 @@ class Program
 
         Console.WriteLine(customer01.Name); // Mohamed
         Console.WriteLine(customer02.Name); // Mohamed
-        // It affects the original variable because Customer is a reference type (class).
+                                            // It affects the original variable because Customer is a reference type (class).
+
+        #endregion
+
+        #region Question 2 (a)
+        // a.Identify at least three problems with this design from an encapsulation perspective.
+
+        //1.All fields are public, so they can be accessed and modified directly from outside the struct.
+        //2.There is no validation to handle invalid values like negative in weight.
+        //3.The data is not protected because any code can modify the fields.
 
         #endregion
     }
